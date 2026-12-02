@@ -3,6 +3,7 @@ import { Image } from "astro:assets";
 import luisa from "@img/equipo/Luisa Fernanda Vanegas.jpg";
 import irene from "@img/equipo/Irene Castro Rodríguez.jpg";
 import tannia from "@img/equipo/Tannia Pasion Becerra.jpg";
+import { getWhatsAppUrl } from "../config/whatsapp";
 
 const lawyers = [
     {
@@ -59,7 +60,7 @@ const lawyers = [
                         <p class="team__practice">{lawyer.practice}</p>
                         <a
                             class="team__contact"
-                            href={`https://wa.me/?text=${encodeURIComponent(`Hola, quisiera contactar a ${lawyer.name}.`)}`}
+                            href={getWhatsAppUrl()}
                             target="_blank"
                             rel="noopener noreferrer"
                             aria-label={`Contactar a ${lawyer.name} por WhatsApp`}

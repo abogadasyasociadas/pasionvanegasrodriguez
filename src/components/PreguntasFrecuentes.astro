@@ -1,4 +1,6 @@
 ---
+import { getWhatsAppUrl } from "../config/whatsapp";
+
 const questions = [
     {
         question: "¿En qué áreas del derecho se especializa Pasion Vanegas Rodríguez?",
@@ -58,7 +60,7 @@ const questions = [
             </div>
             <a
                 class="faq__header-link"
-                href={`https://wa.me/?text=${encodeURIComponent("Hola, quisiera hacer una consulta.")}`}
+                href={getWhatsAppUrl()}
                 target="_blank"
                 rel="noopener noreferrer"
             >
@@ -89,7 +91,7 @@ const questions = [
             </div>
             <a
                 class="faq__cta-button"
-                href={`https://wa.me/?text=${encodeURIComponent("Hola, quisiera hacer una consulta.")}`}
+                href={getWhatsAppUrl()}
                 target="_blank"
                 rel="noopener noreferrer"
             >

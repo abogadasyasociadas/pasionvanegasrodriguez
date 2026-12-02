@@ -1,6 +1,7 @@
 ---
 import { Image } from "astro:assets";
 import city from "@img/City.jpg";
+import { getWhatsAppUrl } from "../config/whatsapp";
 ---
 
 <section
@@ -22,7 +23,7 @@ import city from "@img/City.jpg";
         </p>
         <a
             class="consultation__button"
-            href={`https://wa.me/?text=${encodeURIComponent("Hola, quisiera reservar una consulta.")}`}
+            href={getWhatsAppUrl()}
             target="_blank"
             rel="noopener noreferrer"
         >

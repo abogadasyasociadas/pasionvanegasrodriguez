@@ -5,6 +5,7 @@ import whatsappIcon from "@img/icons/icon-whatsapp 1.svg";
 import experienceIcon from "@img/icons/build.svg";
 import clientsIcon from "@img/icons/users.svg";
 import successIcon from "@img/icons/shield-check.svg";
+import { getWhatsAppUrl } from "../config/whatsapp";
 ---
 
 <!--==================== HOME SECTION ====================-->
@@ -29,7 +30,7 @@ import successIcon from "@img/icons/shield-check.svg";
             </p>
             <a
                 class="home__whatsapp button"
-                href="https://wa.me/?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20sus%20servicios%20legales."
+                href={getWhatsAppUrl()}
                 target="_blank"
                 rel="noopener noreferrer"
             >

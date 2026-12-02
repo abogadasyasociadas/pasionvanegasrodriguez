@@ -1,6 +1,7 @@
 ---
 import { Image } from "astro:assets";
 import logo from "@img/Logo.svg";
+import { getWhatsAppUrl } from "../config/whatsapp";
 
 const year = new Date().getFullYear();
 
@@ -30,7 +31,7 @@ const navigation = [
         <div class="footer__contact">
             <a
                 class="footer__social-link"
-                href={`https://wa.me/?text=${encodeURIComponent("Hola, quisiera comunicarme con Pasion Vanegas Rodríguez y Asociadas.")}`}
+                href={getWhatsAppUrl()}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Contactar por WhatsApp"
