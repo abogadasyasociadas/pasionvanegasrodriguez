@@ -16,14 +16,14 @@ const navigation = [
 <footer class="footer">
     <div class="footer__container container">
         <div class="footer__top">
-            <a class="footer__brand" href="#inicio" aria-label="Pasion Vanegas Rodríguez y Asociadas, inicio">
-                <Image src={logo} alt="" class="footer__logo" />
+            <a class="footer__brand" href="#inicio" aria-label="Pasion Vanegas Rodríguez y Asociadas, inicio" title="Ir al inicio">
+                <Image src={logo} alt="logo" title="Logo de Pasion Vanegas Rodríguez" class="footer__logo" />
                 <p>Pasion Vanegas Rodríguez <br> <span>Abogadas & asociadas</span></p>
             </a>
 
             <nav class="footer__nav" aria-label="Navegación del pie de página">
                 {navigation.map((item) => (
-                    <a class="footer__link" href={item.href}>{item.label}</a>
+                    <a class="footer__link" href={item.href} title={`Ir a ${item.label}`}>{item.label}</a>
                 ))}
             </nav>
         </div>
@@ -35,6 +35,7 @@ const navigation = [
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Contactar por WhatsApp"
+                title="Contactar por WhatsApp"
             >
                 <i class="ri-whatsapp-line" aria-hidden="true"></i>
             </a>

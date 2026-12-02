@@ -50,6 +50,7 @@ const lawyers = [
                     <Image
                         src={lawyer.image}
                         alt={`Retrato de ${lawyer.name}`}
+                        title={`Retrato de ${lawyer.name}`}
                         class="team__image"
                         widths={[480, 640]}
                         sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 33vw"
@@ -64,6 +65,7 @@ const lawyers = [
                             target="_blank"
                             rel="noopener noreferrer"
                             aria-label={`Contactar a ${lawyer.name} por WhatsApp`}
+                            title={`Contactar a ${lawyer.name} por WhatsApp`}
                         >
                             <i class="ri-arrow-up-right-line" aria-hidden="true"></i>
                         </a>

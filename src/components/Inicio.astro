@@ -10,7 +10,12 @@ import { getWhatsAppUrl } from "../config/whatsapp";
 
 <!--==================== HOME SECTION ====================-->
 <section class="home section" id="inicio" aria-labelledby="home-title">
-    <Image src={image1} alt="" class="home__bg" />
+    <Image
+        src={image1}
+        alt="banner dama de la justicia"
+        title="Fondo de la sección de inicio"
+        class="home__bg"
+    />
     <div class="home__shadow" aria-hidden="true"></div>
     <div class="home__container container grid">
         <div class="home__data">
@@ -33,15 +38,22 @@ import { getWhatsAppUrl } from "../config/whatsapp";
                 href={getWhatsAppUrl()}
                 target="_blank"
                 rel="noopener noreferrer"
+                title="Escribir por WhatsApp"
             >
-                <Image src={whatsappIcon} alt="" class="home__whatsapp-icon" />
+                <Image
+                    src={whatsappIcon}
+                    alt="WhatsApp icon"
+                    title="WhatsApp"
+                    class="home__whatsapp-icon"
+                />
                 <span>Escribir por WhatsApp</span>
             </a>
             <ul class="home__stats" aria-label="Resultados y experiencia">
                 <li class="home__stat">
                     <Image
                         src={experienceIcon}
-                        alt=""
+                        alt="Experience icon"
+                        title="Años de experiencia"
                         class="home__stat-icon"
                     />
                     <div class="home__stat-data">
@@ -52,14 +64,24 @@ import { getWhatsAppUrl } from "../config/whatsapp";
                     </div>
                 </li>
                 <li class="home__stat">
-                    <Image src={clientsIcon} alt="" class="home__stat-icon" />
+                    <Image
+                        src={clientsIcon}
+                        alt="Clients icon"
+                        title="Clientes atendidos"
+                        class="home__stat-icon"
+                    />
                     <div class="home__stat-data">
                         <strong class="home__stat-value">5K+</strong>
                         <span class="home__stat-label">Clientes felices</span>
                     </div>
                 </li>
                 <li class="home__stat">
-                    <Image src={successIcon} alt="" class="home__stat-icon" />
+                    <Image
+                        src={successIcon}
+                        alt="Success icon"
+                        title="Tasa de éxito"
+                        class="home__stat-icon"
+                    />
                     <div class="home__stat-data">
                         <strong class="home__stat-value">98%</strong>
                         <span class="home__stat-label">
