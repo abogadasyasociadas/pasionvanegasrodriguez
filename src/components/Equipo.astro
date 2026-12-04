@@ -3,6 +3,7 @@ import { Image } from "astro:assets";
 import luisa from "@img/equipo/Luisa Fernanda Vanegas.jpg";
 import irene from "@img/equipo/Irene Castro Rodríguez.jpg";
 import tannia from "@img/equipo/Tannia Pasion Becerra.jpg";
+import { getWhatsAppUrl } from "../config/whatsapp";
 
 const lawyers = [
     {
@@ -34,11 +35,11 @@ const lawyers = [
                 <span>Nuestras abogadas</span>
             </p>
             <h2 class="team__title" id="team-title">
-                Conozca a nuestro equipo legal
+                Conozca nuestro equipo legal
             </h2>
             <p class="team__description">
                 Nuestras abogadas, con amplia experiencia y dedicación, aportan
-                un gran conocimiento, habilidad y pasión y responsabilidad a
+                un gran conocimiento, habilidad, pasión y responsabilidad a
                 cada caso.
             </p>
         </header>
@@ -49,6 +50,7 @@ const lawyers = [
                     <Image
                         src={lawyer.image}
                         alt={`Retrato de ${lawyer.name}`}
+                        title={`Retrato de ${lawyer.name}`}
                         class="team__image"
                         widths={[480, 640]}
                         sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 33vw"
@@ -59,10 +61,11 @@ const lawyers = [
                         <p class="team__practice">{lawyer.practice}</p>
                         <a
                             class="team__contact"
-                            href={`https://wa.me/?text=${encodeURIComponent(`Hola, quisiera contactar a ${lawyer.name}.`)}`}
+                            href={getWhatsAppUrl()}
                             target="_blank"
                             rel="noopener noreferrer"
                             aria-label={`Contactar a ${lawyer.name} por WhatsApp`}
+                            title={`Contactar a ${lawyer.name} por WhatsApp`}
                         >
                             <i class="ri-arrow-up-right-line" aria-hidden="true"></i>
                         </a>

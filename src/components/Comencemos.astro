@@ -1,6 +1,7 @@
 ---
 import { Image } from "astro:assets";
 import city from "@img/City.jpg";
+import { getWhatsAppUrl } from "../config/whatsapp";
 ---
 
 <section
@@ -17,14 +18,15 @@ import city from "@img/City.jpg";
             ¿Necesita ayuda legal? Estamos aquí para ayudarle.
         </h2>
         <p class="consultation__description">
-            Solicite una consulta con nuestro equipo de expertas y dé el primer
+            Solicite una consulta con nuestras abogadas expertas y dé el primer
             paso hacia su solución.
         </p>
         <a
             class="consultation__button"
-            href={`https://wa.me/?text=${encodeURIComponent("Hola, quisiera reservar una consulta.")}`}
+            href={getWhatsAppUrl()}
             target="_blank"
             rel="noopener noreferrer"
+            title="Reservar una consulta por WhatsApp"
         >
             <span>Reserve su consulta</span>
             <i class="ri-arrow-right-line" aria-hidden="true"></i>
@@ -33,6 +35,7 @@ import city from "@img/City.jpg";
     <Image
         src={city}
         alt="Vista de una ciudad al atardecer"
+        title="Vista de una ciudad al atardecer"
         class="consultation__image"
         widths={[640, 960, 1280]}
         sizes="(max-width: 760px) 100vw, 40vw"
